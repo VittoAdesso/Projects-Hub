@@ -140,7 +140,6 @@ export const HomePage: React.FC = () => {
       <footer className="border-t border-surface-border py-8 text-xs text-muted-foreground">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p>Project Hub &mdash; Colección editorial de herramientas estáticas</p>
-          <p className="font-mono text-[11px]">Listo para producción en Vercel</p>
         </div>
       </footer>
     </div>
